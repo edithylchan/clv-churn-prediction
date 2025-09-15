@@ -1,0 +1,13 @@
+{
+  "total_customers": 7043,
+  "total_portfolio_value": 7673493.63736442,
+  "customers_at_risk": 18,
+  "value_at_risk": 125854.94910910475,
+  "recommended_investment": 121701.315,
+  "expected_returns": 216243.66595074788,
+  "net_benefit": 94542.35095074786,
+  "roi_percentage": 77.6839189870281,
+  "optimal_churn_threshold": 0.3,
+  "optimal_clv_threshold": 896.560280064,
+  "timestamp": "2025-09-13T09:14:37.113706"
+}

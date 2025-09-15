@@ -1,0 +1,38 @@
+{
+  "timestamp": "20250913_092712",
+  "model_name": "XGBoost",
+  "model_type": "XGBClassifier",
+  "feature_columns": [
+    "Contract_MonthToMonth",
+    "Contract_Commitment_Score",
+    "tenure",
+    "ChargesPerService",
+    "Internet_Fiber",
+    "Tenure_Established",
+    "Payment_ElectronicCheck",
+    "Tenure_VeryNew",
+    "MonthlyCharges",
+    "MonthlyCharges_Percentile",
+    "Payment_AutoPay",
+    "TotalCharges",
+    "Basic_Customer",
+    "Family_Status",
+    "Security_Services_Count"
+  ],
+  "performance_metrics": {
+    "auc_score": 0.8395063163605363,
+    "accuracy": 0.7970191625266146,
+    "cv_auc_mean": 0.8317036348430712,
+    "cv_auc_std": 0.009104919419172687
+  },
+  "training_data_shape": [
+    5634,
+    15
+  ],
+  "test_data_shape": [
+    1409,
+    15
+  ],
+  "uses_feature_scaling": false,
+  "optimal_threshold": 0.30000000000000004
+}

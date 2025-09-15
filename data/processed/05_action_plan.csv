@@ -1,0 +1,5 @@
+Segment,Customer_Count,Total_CLV,Priority,Strategy,Budget_Allocation,Target_Outcome
+"High Risk, High Value",18,18566.7612892691,CRITICAL - Immediate Action Required,Aggressive Retention Campaign,40-50% of retention budget,60-70% retention rate improvement
+"Low Risk, High Value",3504,5867840.036264282,HIGH - Growth and Upsell Focus,Value Maximization & Loyalty Building,25-30% of retention budget,15-25% revenue increase per customer
+"High Risk, Low Value",298,107288.18781983564,MEDIUM - Selective Intervention,Cost-Effective Retention,15-20% of retention budget,30-40% retention rate improvement
+"Low Risk, Low Value",3223,1679798.651991034,LOW - Monitoring and Efficiency,Passive Monitoring & Automation,5-10% of retention budget,Maintain current retention levels efficiently

@@ -1,0 +1,15 @@
+Contract_MonthToMonth
+Contract_Commitment_Score
+tenure
+ChargesPerService
+Internet_Fiber
+Tenure_Established
+Payment_ElectronicCheck
+Tenure_VeryNew
+MonthlyCharges
+MonthlyCharges_Percentile
+Payment_AutoPay
+TotalCharges
+Basic_Customer
+Family_Status
+Security_Services_Count

@@ -1,0 +1,357 @@
+{
+  "selected_features": [
+    "Contract_MonthToMonth",
+    "Contract_Commitment_Score",
+    "tenure",
+    "ChargesPerService",
+    "Internet_Fiber",
+    "Tenure_Established",
+    "Payment_ElectronicCheck",
+    "Tenure_VeryNew",
+    "MonthlyCharges",
+    "MonthlyCharges_Percentile",
+    "Payment_AutoPay",
+    "TotalCharges",
+    "Basic_Customer",
+    "Family_Status",
+    "Security_Services_Count"
+  ],
+  "feature_categories": {
+    "Demographic": [
+      "SeniorCitizen",
+      "Partner_Binary",
+      "Dependents_Binary",
+      "Family_Status",
+      "Single_Customer",
+      "Senior_Single"
+    ],
+    "Tenure_Loyalty": [
+      "tenure",
+      "Tenure_VeryNew",
+      "Tenure_New",
+      "Tenure_Established",
+      "Tenure_Contract_Alignment"
+    ],
+    "Financial": [
+      "MonthlyCharges",
+      "TotalCharges",
+      "AvgChargesPerMonth",
+      "ChargesGrowthRatio",
+      "MonthlyCharges_Percentile",
+      "ChargesPerService"
+    ],
+    "Contract_Payment": [
+      "Contract_MonthToMonth",
+      "Contract_Commitment_Score",
+      "Payment_ElectronicCheck",
+      "Payment_AutoPay"
+    ],
+    "Services": [
+      "Internet_Fiber",
+      "Services_Count",
+      "Security_Services_Count",
+      "Entertainment_Services_Count",
+      "Service_Penetration",
+      "Service_Complexity",
+      "Premium_Customer",
+      "Basic_Customer"
+    ]
+  },
+  "feature_ranking": [
+    {
+      "Feature": "Contract_MonthToMonth",
+      "F_Score": 1114.2201937049333,
+      "MI_Score": 0.09422985619842983,
+      "Abs_Correlation": 0.4051,
+      "F_Score_Norm": 0.9999999999999999,
+      "MI_Score_Norm": 0.9307904151171905,
+      "Corr_Norm": 1.0,
+      "Composite_Score": 0.9792371245351572
+    },
+    {
+      "Feature": "Contract_Commitment_Score",
+      "F_Score": 1055.4258248606573,
+      "MI_Score": 0.10100670908924059,
+      "Abs_Correlation": 0.3967,
+      "F_Score_Norm": 0.946990571297374,
+      "MI_Score_Norm": 1.0,
+      "Corr_Norm": 0.9777365491651206,
+      "Composite_Score": 0.9721171932684858
+    },
+    {
+      "Feature": "tenure",
+      "F_Score": 763.8901825832717,
+      "MI_Score": 0.0694983940160725,
+      "Abs_Correlation": 0.3522,
+      "F_Score_Norm": 0.6841399250984247,
+      "MI_Score_Norm": 0.6782168003782879,
+      "Corr_Norm": 0.8597932679565333,
+      "Composite_Score": 0.7350589905398162
+    },
+    {
+      "Feature": "ChargesPerService",
+      "F_Score": 635.306857500534,
+      "MI_Score": 0.08025804780511203,
+      "Abs_Correlation": 0.3193,
+      "F_Score_Norm": 0.5682082680825412,
+      "MI_Score_Norm": 0.7881013122926502,
+      "Corr_Norm": 0.7725947521865888,
+      "Composite_Score": 0.6954921265767882
+    },
+    {
+      "Feature": "Internet_Fiber",
+      "F_Score": 610.1999220658564,
+      "MI_Score": 0.05238350538490666,
+      "Abs_Correlation": 0.308,
+      "F_Score_Norm": 0.5455716732856648,
+      "MI_Score_Norm": 0.503428538545915,
+      "Corr_Norm": 0.7426451099920488,
+      "Composite_Score": 0.592050763875655
+    },
+    {
+      "Feature": "Tenure_Established",
+      "F_Score": 578.7278285445104,
+      "MI_Score": 0.050168628432014195,
+      "Abs_Correlation": 0.3094,
+      "F_Score_Norm": 0.5171962058652916,
+      "MI_Score_Norm": 0.4808087890919984,
+      "Corr_Norm": 0.7463556851311953,
+      "Composite_Score": 0.5750278246130747
+    },
+    {
+      "Feature": "Payment_ElectronicCheck",
+      "F_Score": 595.4244905512516,
+      "MI_Score": 0.0493929634374477,
+      "Abs_Correlation": 0.3019,
+      "F_Score_Norm": 0.5322500372375175,
+      "MI_Score_Norm": 0.472887198768728,
+      "Corr_Norm": 0.7264776040286245,
+      "Composite_Score": 0.5727094557342127
+    },
+    {
+      "Feature": "Tenure_VeryNew",
+      "F_Score": 548.2632536931835,
+      "MI_Score": 0.044943219622849195,
+      "Abs_Correlation": 0.3085,
+      "F_Score_Norm": 0.48972912457363743,
+      "MI_Score_Norm": 0.4274435500419267,
+      "Corr_Norm": 0.7439703153988868,
+      "Composite_Score": 0.547315809461699
+    },
+    {
+      "Feature": "MonthlyCharges",
+      "F_Score": 229.90382267903345,
+      "MI_Score": 0.051373461952274324,
+      "Abs_Correlation": 0.1934,
+      "F_Score_Norm": 0.20269395620825542,
+      "MI_Score_Norm": 0.4931133247125321,
+      "Corr_Norm": 0.43890803074476537,
+      "Composite_Score": 0.3606839891204914
+    },
+    {
+      "Feature": "MonthlyCharges_Percentile",
+      "F_Score": 211.09975059264966,
+      "MI_Score": 0.0483703222906835,
+      "Abs_Correlation": 0.1847,
+      "F_Score_Norm": 0.1857400686476571,
+      "MI_Score_Norm": 0.4624433289678058,
+      "Corr_Norm": 0.4158494566657832,
+      "Composite_Score": 0.33778386314913955
+    },
+    {
+      "Feature": "Payment_AutoPay",
+      "F_Score": 283.3308719035046,
+      "MI_Score": 0.029718659572257833,
+      "Abs_Correlation": 0.2099,
+      "F_Score_Norm": 0.25086417067484057,
+      "MI_Score_Norm": 0.27196054073039133,
+      "Corr_Norm": 0.4826398091704214,
+      "Composite_Score": 0.32672577324018004
+    },
+    {
+      "Feature": "TotalCharges",
+      "F_Score": 219.6914563446524,
+      "MI_Score": 0.038609646830298106,
+      "Abs_Correlation": 0.1983,
+      "F_Score_Norm": 0.19348641276950698,
+      "MI_Score_Norm": 0.3627610269209215,
+      "Corr_Norm": 0.45189504373177847,
+      "Composite_Score": 0.32179138630361276
+    },
+    {
+      "Feature": "Basic_Customer",
+      "F_Score": 237.91107976066206,
+      "MI_Score": 0.01867663607485337,
+      "Abs_Correlation": 0.1978,
+      "F_Score_Norm": 0.20991335717667844,
+      "MI_Score_Norm": 0.15919228755525652,
+      "Corr_Norm": 0.45056983832494035,
+      "Composite_Score": 0.26689398063473047
+    },
+    {
+      "Feature": "Family_Status",
+      "F_Score": 196.26150464048172,
+      "MI_Score": 0.02119780001777949,
+      "Abs_Correlation": 0.1842,
+      "F_Score_Norm": 0.1723617986477394,
+      "MI_Score_Norm": 0.18494003694908304,
+      "Corr_Norm": 0.41452425125894515,
+      "Composite_Score": 0.2487840059215042
+    },
+    {
+      "Feature": "Security_Services_Count",
+      "F_Score": 174.20765967172227,
+      "MI_Score": 0.017721340795750384,
+      "Abs_Correlation": 0.1731,
+      "F_Score_Norm": 0.15247789232353648,
+      "MI_Score_Norm": 0.1494361971143859,
+      "Corr_Norm": 0.38510469122714025,
+      "Composite_Score": 0.22135342343187245
+    },
+    {
+      "Feature": "ChargesGrowthRatio",
+      "F_Score": 5.089794015046734,
+      "MI_Score": 0.07445893210141619,
+      "Abs_Correlation": 0.0278,
+      "F_Score_Norm": 0.0,
+      "MI_Score_Norm": 0.7288770090641712,
+      "Corr_Norm": 0.0,
+      "Composite_Score": 0.21866310271925135
+    },
+    {
+      "Feature": "Dependents_Binary",
+      "F_Score": 162.49241715510666,
+      "MI_Score": 0.01284640493400202,
+      "Abs_Correlation": 0.1642,
+      "F_Score_Norm": 0.1419153448359812,
+      "MI_Score_Norm": 0.0996502134493987,
+      "Corr_Norm": 0.3615160349854228,
+      "Composite_Score": 0.19511601246483892
+    },
+    {
+      "Feature": "Tenure_Contract_Alignment",
+      "F_Score": 49.634771942002374,
+      "MI_Score": 0.04294524800661881,
+      "Abs_Correlation": 0.0833,
+      "F_Score_Norm": 0.04016207466625244,
+      "MI_Score_Norm": 0.4070389775368272,
+      "Corr_Norm": 0.14709780015902463,
+      "Composite_Score": 0.18230586317525652
+    },
+    {
+      "Feature": "Senior_Single",
+      "F_Score": 125.32081804793873,
+      "MI_Score": 0.016044157371594814,
+      "Abs_Correlation": 0.151,
+      "F_Score_Norm": 0.10840116190711989,
+      "MI_Score_Norm": 0.13230772016079378,
+      "Corr_Norm": 0.32653061224489793,
+      "Composite_Score": 0.18101196448455548
+    },
+    {
+      "Feature": "Single_Customer",
+      "F_Score": 146.26131971619358,
+      "MI_Score": 0.005367538596159571,
+      "Abs_Correlation": 0.1628,
+      "F_Score_Norm": 0.12728126984944102,
+      "MI_Score_Norm": 0.02327121526604442,
+      "Corr_Norm": 0.3578054598462762,
+      "Composite_Score": 0.1652355104734726
+    },
+    {
+      "Feature": "AvgChargesPerMonth",
+      "F_Score": 35.938908315309476,
+      "MI_Score": 0.04020133978923912,
+      "Abs_Correlation": 0.0726,
+      "F_Score_Norm": 0.027813784843412608,
+      "MI_Score_Norm": 0.3790164202021558,
+      "Corr_Norm": 0.11873840445269017,
+      "Composite_Score": 0.16045196133381884
+    },
+    {
+      "Feature": "Partner_Binary",
+      "F_Score": 122.18063278957457,
+      "MI_Score": 0.009061740938368201,
+      "Abs_Correlation": 0.1504,
+      "F_Score_Norm": 0.10556994813889015,
+      "MI_Score_Norm": 0.06099878803423153,
+      "Corr_Norm": 0.32494036575669233,
+      "Composite_Score": 0.15800972539283323
+    },
+    {
+      "Feature": "SeniorCitizen",
+      "F_Score": 121.97960838863723,
+      "MI_Score": 0.0053007953500834315,
+      "Abs_Correlation": 0.1509,
+      "F_Score_Norm": 0.10538870308331008,
+      "MI_Score_Norm": 0.02258959026560735,
+      "Corr_Norm": 0.3262655711635304,
+      "Composite_Score": 0.14681202966206536
+    },
+    {
+      "Feature": "Services_Count",
+      "F_Score": 40.49559019154083,
+      "MI_Score": 0.029959184923971982,
+      "Abs_Correlation": 0.0877,
+      "F_Score_Norm": 0.03192212221970796,
+      "MI_Score_Norm": 0.2744169404802665,
+      "Corr_Norm": 0.15875960773919956,
+      "Composite_Score": 0.142721813353723
+    },
+    {
+      "Feature": "Service_Complexity",
+      "F_Score": 10.008816404668112,
+      "MI_Score": 0.04535442801690226,
+      "Abs_Correlation": 0.038,
+      "F_Score_Norm": 0.004435026207014738,
+      "MI_Score_Norm": 0.43164307491155013,
+      "Corr_Norm": 0.027034190299496413,
+      "Composite_Score": 0.13937719004611984
+    },
+    {
+      "Feature": "Service_Penetration",
+      "F_Score": 40.49559019153832,
+      "MI_Score": 0.019234893891983296,
+      "Abs_Correlation": 0.0877,
+      "F_Score_Norm": 0.031922122219705695,
+      "MI_Score_Norm": 0.1648935758086191,
+      "Corr_Norm": 0.15875960773919956,
+      "Composite_Score": 0.10986480395222788
+    },
+    {
+      "Feature": "Entertainment_Services_Count",
+      "F_Score": 34.196202375320176,
+      "MI_Score": 0.013036814461646173,
+      "Abs_Correlation": 0.0712,
+      "F_Score_Norm": 0.026242548548314613,
+      "MI_Score_Norm": 0.10159479813764727,
+      "Corr_Norm": 0.11502782931354359,
+      "Composite_Score": 0.0754838076546831
+    },
+    {
+      "Feature": "Tenure_New",
+      "F_Score": 37.104814160944066,
+      "MI_Score": 0.0030888715196930594,
+      "Abs_Correlation": 0.0706,
+      "F_Score_Norm": 0.028864973996609183,
+      "MI_Score_Norm": 0.0,
+      "Corr_Norm": 0.1134375828253379,
+      "Composite_Score": 0.04557726444624505
+    },
+    {
+      "Feature": "Premium_Customer",
+      "F_Score": 8.480593050463137,
+      "MI_Score": 0.006536896430856087,
+      "Abs_Correlation": 0.0327,
+      "F_Score_Norm": 0.0030571689644107412,
+      "MI_Score_Norm": 0.035213450345183736,
+      "Corr_Norm": 0.012987012987012991,
+      "Composite_Score": 0.015683006585423313
+    }
+  ],
+  "engineering_summary": {
+    "total_features_created": 35,
+    "final_features_selected": 15,
+    "avg_correlation_improvement": "+20.5%"
+  }
+}
